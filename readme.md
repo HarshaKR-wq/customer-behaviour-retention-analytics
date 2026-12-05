@@ -114,19 +114,19 @@ The interactive Power BI dashboard contains three pages.
 
 ### Overview Dashboard
 
-![Overview Dashboard](images/Overview_Dashboard.png)
+![Overview Dashboard](./images/Overview_Dashboard.png)
 
 Provides an overview of revenue performance, invoices, customer metrics, monthly revenue trends, and customer segment contribution.
 
 ### Customer Analysis Dashboard
 
-![Customer Analysis Dashboard](images/Customer_Analysis_Dashboard.png)
+![Customer Analysis Dashboard](./images/Customer_Analysis_Dashboard.png)
 
 Explores customer purchasing frequency, customer segment distribution, and revenue contribution across customer segments.
 
 ### Retention Analysis Dashboard
 
-![Retention Analysis Dashboard](images/Retention_Analysis_Dashboard.png)
+![Retention Analysis Dashboard](./images/Retention_Analysis_Dashboard.png)
 
 Presents repeat purchase metrics and a cohort retention heatmap to understand customer retention over time.
 
